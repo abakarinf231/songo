@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songo - Version Distante</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- EN-TETE -->
+    <header class="header">
+        <div class="logo-zone">
+            <h1>Songo</h1>
+            <p>Version distante</p>
+        </div>
+
+        <div class="actions">
+            <button id="btnConnexion">Connexion</button>
+            <button id="btnRegles">Règles</button>
+            <button id="btnQuitter">Quitter</button>
+        </div>
+    </header>
+
+    <!-- INFORMATIONS -->
+    <section class="infos">
+        <div class="carte">
+            <h3>Code</h3>
+            <p id="codePartie">A964A914</p>
+        </div>
+
+        <div class="carte">
+            <h3>Votre camp</h3>
+            <p id="camp">Sud</p>
+        </div>
+
+        <div class="carte">
+            <h3>Tour</h3>
+            <p id="tour">Sud</p>
+        </div>
+
+        <div class="carte">
+            <h3>État</h3>
+            <p id="etat">En attente</p>
+        </div>
+    </section>
+
+    <!-- CONNEXION ADVERSAIRE -->
+    <section class="connexion">
+        <label for="lien">Lien adversaire</label>
+
+        <div class="zone-lien">
+            <input
+                type="text"
+                id="lien"
+                placeholder="Entrer le code ou le lien de l'adversaire">
+            <button id="btnConnecter">
+                Connecter
+            </button>
+        </div>
+    </section>
+
+    <!-- ZONE DE JEU -->
+    <section class="jeu">
+
+        <!-- SCORE NORD -->
+        <div class="score score-nord">
+            <h2>Nord</h2>
+            <span id="scoreNord">0</span>
+            <p>Graines</p>
+        </div>
+
+        <!-- PLATEAU -->
+        <div class="plateau">
+
+            <!-- CASES NORD -->
+            <div class="ligne nord">
+
+                <button class="case" id="N1">
+                    <span>N1</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N2">
+                    <span>N2</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N3">
+                    <span>N3</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N4">
+                    <span>N4</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N5">
+                    <span>N5</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N6">
+                    <span>N6</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="N7">
+                    <span>N7</span>
+                    <strong>5</strong>
+                </button>
+
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="message">
+                <h2 id="messageJeu">
+                    En attente de l'adversaire
+                </h2>
+            </div>
+
+            <!-- CASES SUD -->
+            <div class="ligne sud">
+
+                <button class="case" id="S1">
+                    <span>S1</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S2">
+                    <span>S2</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S3">
+                    <span>S3</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S4">
+                    <span>S4</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S5">
+                    <span>S5</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S6">
+                    <span>S6</span>
+                    <strong>5</strong>
+                </button>
+
+                <button class="case" id="S7">
+                    <span>S7</span>
+                    <strong>5</strong>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SCORE SUD -->
+        <div class="score score-sud">
+            <h2>Sud</h2>
+            <span id="scoreSud">0</span>
+            <p>Graines</p>
+        </div>
+
+    </section>
+
+    <!-- HISTORIQUE -->
+    <section class="bas">
+
+        <div class="dernier-coup">
+            <h3>Dernier coup</h3>
+            <p id="dernierCoup">
+                Aucun coup joué.
+            </p>
+        </div>
+
+        <div class="historique">
+            <h3>Historique</h3>
+
+            <ul id="listeHistorique">
+                <li>La partie n'a pas encore commencé.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
